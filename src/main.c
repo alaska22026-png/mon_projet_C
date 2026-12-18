@@ -26,6 +26,6 @@ int main() {
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
 
     printf("Multiplication : %d * %d = %d\n", x, y, multiplication(x, y));
-    
+    printf("Puissance : %d ^ %d = %d\n",x,y,puissance(x,y));
     return 0;
 }
