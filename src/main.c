@@ -5,11 +5,7 @@
 int main() {
     int x = 10, y = 5;
 
-<<<<<<< HEAD
-    printf("=== Calculatrice main ===\n\n");
-=======
-    printf("=== Calculatrice (version branche) ===\n\n");
->>>>>>> branche-conflit
+    printf("=== Calculatrice (version finale) ===\n\n");
     printf("Valeurs initiales : x = %d, y = %d\n\n", x, y);
 
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
